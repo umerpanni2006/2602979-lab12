@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tables.html">Tables</a></li>
+            <li><a href="register.html" class="active">Register</a></li>
+            <li><a href="media.html">Media</a></li>
+        </ul>
+    </nav>
+
+    <h1>Registration Form</h1>
+    <p>Syeda Abiha - Roll No: 2602948</p>
+    <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+        <label for="program">Program</label>
+        <select id="program" name="program">
+            <option>BS Computer Science</option>
+            <option>BS Software Engineering</option>
+        </select>
+        <label for="comments">Comments</label>
+        <textarea id="comments" name="comments" rows="4"></textarea>
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
